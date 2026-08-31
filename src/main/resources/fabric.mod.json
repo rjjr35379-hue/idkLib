@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "idklib",
+  "version": "${version}",
+  "name": "idkLib",
+  "description": "name will change later ",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/idklib/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.rj.client.idklibClient"
+    ],
+    "main": [
+      "io.github.rj.idklib"
+    ]
+  },
+  "mixins": [
+    "idklib.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
